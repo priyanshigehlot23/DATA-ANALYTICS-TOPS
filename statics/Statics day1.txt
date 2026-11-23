@@ -1,0 +1,11 @@
+Statics 
+
+
+TYPES OF STATICS
+
+
+
+1.Descriptive(Mean,Median,Mode)
+2.Dispersion(Range,Variance,Stanadard Deviation,IQR-Inter Quartile  Range)
+3.Inferntial(sample,population,confidence level,significancelevel,P.alternate
+              hypothesis==>z-test,T-test,Anova,CHI-Square)
