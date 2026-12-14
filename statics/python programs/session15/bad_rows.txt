@@ -1,0 +1,3 @@
+{'upi_id': 'invalidupi', 'amount': '150'} - Error: UPI ID must contain @
+{'upi_id': 'shop@upi@ybl', 'amount': '400'} - Error: UPI ID must contain only one @
+{'upi_id': '', 'amount': '100'} - Error: UPI ID cannot be empty
